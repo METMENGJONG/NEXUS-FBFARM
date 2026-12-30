@@ -1,0 +1,52 @@
+Google Inc. (NVIDIA)
+Google Inc. (Intel)
+Google Inc. (AMD)
+Apple Inc.
+Samsung Electronics
+Huawei Technologies
+Xiaomi Inc.
+Qualcomm
+ARM Holdings
+MediaTek Inc.
+ASUS
+Sony Corporation
+LG Electronics
+HTC Corporation
+Marvell Technology Group
+Realtek Semiconductor Corp.
+Texas Instruments
+NXP Semiconductors
+Broadcom Inc.
+NVIDIA Corporation
+Intel Corporation
+Advanced Micro Devices, Inc.
+OnePlus (BBK Electronics)
+OPPO (BBK Electronics)
+Vivo (BBK Electronics)
+Motorola Mobility (Lenovo)
+ZTE Corporation
+BlackBerry Limited
+TCL Corporation
+Sharp Corporation
+Panasonic Corporation
+Honor Device Co., Ltd.
+Nothing Tech (formerly OnePlus co-founder)
+Realme (BBK Electronics)
+Infinix Mobile (Transsion Holdings)
+Tecno Mobile (Transsion Holdings)
+Itel Mobile (Transsion Holdings)
+Meizu Technology Co., Ltd.
+Coolpad Group
+Gionee Mobile
+Micromax Informatics
+Lava International
+Karbonn Mobiles
+Nokia Mobile (HMD Global)
+Alcatel (TCL Corporation)
+Blu Products
+Cat Phones (Caterpillar Inc.)
+Unihertz Corporation
+Fairphone B.V.
+Poco (Xiaomi Sub-brand)
+Redmi (Xiaomi Sub-brand)
+iQOO (Vivo Sub-brand)

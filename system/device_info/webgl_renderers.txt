@@ -1,0 +1,81 @@
+Adreno 610  
+Adreno 612  
+Adreno 615  
+Adreno 618  
+Adreno 620  
+Adreno 630  
+Adreno 640  
+Adreno 650  
+Adreno 730  
+Adreno 740  
+Mali-G31  
+Mali-G51  
+Mali-G52 MP2  
+Mali-G52 MP6  
+Mali-G57 MC2  
+Mali-G57 MC6  
+Mali-G68 MP4  
+Mali-G68 MP6  
+Mali-G71 MP20  
+Mali-G72 MP18  
+Mali-G76 MP10  
+Mali-G76 MP16  
+Mali-G77 MC9  
+Mali-G78 MP24  
+Mali-G710 MC10  
+Mali-G715 MC10  
+PowerVR GE8100  
+PowerVR GE8320  
+PowerVR GM9446  
+PowerVR GX6250  
+PowerVR GT7200  
+PowerVR GT7400  
+PowerVR GT7600  
+Apple A11 GPU  
+Apple A12 GPU  
+Apple A13 GPU  
+Apple A14 GPU  
+Apple A15 GPU  
+Apple A16 GPU  
+Apple A17 GPU  
+Apple M1 GPU  
+Apple M2 GPU  
+Apple M3 GPU  
+Tegra K1  
+Tegra X1  
+Tegra X2  
+Tegra X3  
+Qualcomm Snapdragon Elite Gaming GPU  
+Qualcomm Snapdragon Ultra Gaming GPU  
+ARM Mali-T860  
+ARM Mali-T880  
+ARM Mali-T760  
+ARM Mali-T720  
+ARM Mali-T628  
+ARM Mali-450  
+ARM Mali-400  
+ARM Mali-T880 MP12  
+Vivante GC7000  
+Vivante GC4000  
+Vivante GC7200  
+Adreno 750  
+Mali-G720 MC8  
+Mali-G810 MC12  
+PowerVR GT7800  
+PowerVR GE9200  
+Apple A18 GPU  
+Apple M4 GPU  
+Tegra X4  
+Qualcomm Snapdragon X Elite GPU  
+ARM Mali-G820 MP14  
+ARM Mali-T890 MP10  
+Vivante GC7400  
+Vivante GC8000  
+Adreno 760  
+Mali-G830 MC6  
+PowerVR GT7900  
+Apple A19 GPU  
+Apple M5 GPU  
+Tegra X5  
+Qualcomm Snapdragon X Ultra GPU  
+ARM Mali-G840 MP16  
